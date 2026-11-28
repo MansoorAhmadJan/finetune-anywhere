@@ -77,4 +77,4 @@ A compact local model can organize incident reports into JSON without a cloud in
 
 Thanks to Qwen Pakistan, the finetune-anywhere project, Qwen, Unsloth, Google Colab and Ollama.
 
-Public demo post: pending.
+Public demo post: [Sentinel Lite demonstration on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7532471678979858432/).
