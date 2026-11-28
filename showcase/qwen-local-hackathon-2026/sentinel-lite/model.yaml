@@ -17,8 +17,7 @@ model_link: https://huggingface.co/MansoorAhmadJan/Sentinel-Lite-Qwen3-1.7B-GGUF
 quantization: Q4_K_M
 runtime: Ollama
 hardware_tested: Windows 11 laptop, NVIDIA Quadro RTX 3000 (6 GB VRAM)
-# Pending public demo post.
-demo_video: ''
+demo_video: https://www.linkedin.com/feed/update/urn:li:activity:7532471678979858432/
 repo_link: ''
 before_after:
   prompt: An employee received an email impersonating the HR department and requesting their password. The employee did not respond or click any links.
